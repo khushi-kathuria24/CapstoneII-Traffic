@@ -25,6 +25,7 @@ const userSchema = new mongoose.Schema({
   role: { type: String, enum: ["admin", "operator"], default: "operator" }
 }, { timestamps: true });
 const User = mongoose.model("User", userSchema);
+// hi paarth sehgal
 
 app.use(cors({ origin: clientUrl, credentials: true }));
 app.use(express.json());
